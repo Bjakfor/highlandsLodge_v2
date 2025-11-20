@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlands Lodge - Luxury Reimagined</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Elegant Navbar -->
+    <nav class="navbar navbar-expand-lg elegant-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Highlands Lodge</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rooms">Rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#restaurant">Restaurant</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-book-nav" href="#book">Reserve Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Booking Form -->
+    <section class="hero-section" id="home">
+        <!-- Background layers for slider (controlled by JS) -->
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-layer layer-a"></div>
+            <div class="hero-layer layer-b"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-subtitle">Luxury Redefined</div>
+                <h1 class="hero-title">Experience The Pinnacle of Elegance</h1>
+                <p class="hero-description">Nestled in the breathtaking highlands of Lesotho, discover a sanctuary where sophistication meets serenity. Your journey to extraordinary begins here.</p>
+            </div>
+            
+            <div class="booking-form-card">
+                <h3>Reserve Your Stay</h3>
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label>Check-In</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Check-Out</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Guests</label>
+                        <select class="form-control" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Room Type</label>
+                        <select class="form-control" required>
+                            <option value="">Select room</option>
+                            <option value="single">Single Room</option>
+                            <option value="double">Double Sharing</option>
+                            <option value="family3">Family of Three</option>
+                            <option value="family4">Family of Four</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-book-hero">Check Availability</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section: moved to sit under Wine & Liquor -->
+
+    <!-- Rooms Section -->
+    <section class="rooms-section" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Accommodations</div>
+                <h2 class="section-title">Luxurious Sanctuaries</h2>
+                <p class="section-description">Each room is meticulously designed to provide an unparalleled experience of comfort and elegance</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="room-card">
+                        <div class="room-image-container">
+                            <img src="images/rooms/single-suite.jpg" alt="Single Room">
+                            <div class="room-badge">Premium</div>
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-title">Single Suite</h3>
+                            <p class="room-description">Intimate sanctuary perfect for solo travelers seeking tranquility and refined comfort</p>
+                            <div class="room-features">
+                                <div class="room-feature">
+                                    <i class="fas fa-wifi"></i>
+                                    <span>Free Wi-Fi</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-concierge-bell"></i>
+                                    <span>24/7 Service</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>Luxury Bath</span>
+                                </div>
+                            </div>
+                            <div class="room-price">M 932<span class="room-price-label">/night</span></div>
+                            <a href="#book" class="btn-view-room">Reserve Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="room-card">
+                        <div class="room-image-container">
+                            <img src="images/rooms/double-suite.jpg" alt="Double Room">
+                            <div class="room-badge">Executive</div>
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-title">Double Sharing Suite</h3>
+                            <p class="room-description">Sophisticated elegance designed for business travelers and couples seeking premium amenities</p>
+                            <div class="room-features">
+                                <div class="room-feature">
+                                    <i class="fas fa-coffee"></i>
+                                    <span>Coffee Bar</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-tv"></i>
+                                    <span>Smart TV</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Climate Control</span>
+                                </div>
+                            </div>
+                            <div class="room-price">M 1,107<span class="room-price-label">/night</span></div>
+                            <a href="#book" class="btn-view-room">Reserve Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="room-card">
+                        <div class="room-image-container">
+                            <img src="images/rooms/family-3.jpg" alt="Family Room 3">
+                            <div class="room-badge">Deluxe</div>
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-title">Family Suite - Three</h3>
+                            <p class="room-description">Spacious retreat with panoramic views, perfect for families creating unforgettable memories</p>
+                            <div class="room-features">
+                                <div class="room-feature">
+                                    <i class="fas fa-utensils"></i>
+                                    <span>Kitchenette</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Mountain View</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-couch"></i>
+                                    <span>Living Area</span>
+                                </div>
+                            </div>
+                            <div class="room-price">M 1,437<span class="room-price-label">/night</span></div>
+                            <a href="#book" class="btn-view-room">Reserve Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="room-card">
+                        <div class="room-image-container">
+                            <img src="images/rooms/family-4.jpg" alt="Family Room 4">
+                            <div class="room-badge">Presidential</div>
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-title">Family Suite - Four</h3>
+                            <p class="room-description">Ultimate luxury with exclusive services, panoramic vistas, and unmatched sophistication</p>
+                            <div class="room-features">
+                                <div class="room-feature">
+                                    <i class="fas fa-gem"></i>
+                                    <span>VIP Service</span>
+                                </div>
+                                <div class="room-feature">
+                                    <i class="fas fa-champagne-glasses"></i>
+                                    <span>Complimentary Breakfast</span>
+                                </div>
+                            </div>
+                            <div class="room-price">M 1,725<span class="room-price-label">/night</span></div>
+                            <a href="#book" class="btn-view-room">Reserve Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Excellence in Service</div>
+                <h2 class="section-title">Curated Experiences</h2>
+                <p class="section-description">Every detail crafted to perfection, every moment designed for your comfort</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <h3 class="service-title">Guest Services</h3>
+                        <ul class="service-list">
+                            <li>Daily Housekeeping</li>
+                            <li>Private Check-in/out</li>
+                            <li>Room Service</li>
+                            <li>Packed Lunches (Additional charge)</li>
+                            <li>Laundry Service</li>
+                            <li>Ironing service (Additional charge)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="service-title">Culinary Delights</h3>
+                        <ul class="service-list">
+                            <li>On-site Coffee House</li>
+                            <li>Fine Dining Restaurant</li>
+                            <li>Wine/Champagne (Additional charge)</li>
+                            <li>Special diet meals (on request)</li>
+                            <li>In-room Breakfast</li>
+                            <li>Catering Services</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="service-title">Safety & Transport</h3>
+                        <ul class="service-list">
+                            <li>24/7 Security</li>
+                            <li>Free Parking</li>
+                            <li>Shuttle service (Additional charge)</li>
+                            <li>Fire Safety Systems</li>
+                            <li>Smoke-free Rooms</li>
+                            <li>Designated Smoking Area</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boardroom & Hall Section (Zig-Zag Layout) -->
+    <section class="boardroom-section" id="venues">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Event Spaces</div>
+                <h2 class="section-title">Elegant Venues</h2>
+                <p class="section-description">Sophisticated spaces for your most important gatherings and celebrations</p>
+            </div>
+
+            <!-- Venue Row: Boardroom (Image left, content right) -->
+            <div class="venue-row">
+                <div class="venue-media">
+                    <img src="images/venues/executive-boardroom.jpg" alt="Executive Boardroom" class="venue-img">
+                </div>
+                <div class="venue-content">
+                    <div class="venue-card-content">
+                        <div class="venue-accent">Boardroom</div>
+                        <h3 class="venue-card-title">Executive Boardroom</h3>
+                        <p class="venue-card-desc">State-of-the-art conference facilities designed for productive meetings and corporate events. Equipped with modern AV, configurable seating, and elegant furnishings for a professional experience.</p>
+
+                        <ul class="venue-features">
+                            <li><i class="fas fa-users"></i> Capacity: Up to 30 guests</li>
+                            <li><i class="fas fa-wifi"></i> High-speed Wi-Fi & AV</li>
+                            <li><i class="fas fa-coffee"></i> Catering & Refreshments</li>
+                        </ul>
+
+                        <div class="venue-actions">
+                            <a href="#" class="btn btn-book-venue">Book This Venue</a>
+                            <a href="#" class="btn btn-outline-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Venue Row: Grand Hall (Image right, content left) -->
+            <div class="venue-row reverse">
+                <div class="venue-media">
+                    <img src="images/venues/grand-hall.jpg" alt="Grand Hall" class="venue-img">
+                </div>
+                <div class="venue-content">
+                    <div class="venue-card-content">
+                        <div class="venue-accent">Grand Hall</div>
+                        <h3 class="venue-card-title">Grand Hall</h3>
+                        <p class="venue-card-desc">Magnificent space perfect for weddings, galas, and large celebrations. Customizable layout with premium catering services, staging, and exceptional ambiance.</p>
+
+                        <ul class="venue-features">
+                            <li><i class="fas fa-user-friends"></i> Capacity: Up to 250 guests</li>
+                            <li><i class="fas fa-utensils"></i> Full-service catering</li>
+                            <li><i class="fas fa-music"></i> In-house staging & lighting</li>
+                        </ul>
+
+                        <div class="venue-actions">
+                            <a href="#" class="btn btn-book-venue">Book This Venue</a>
+                            <a href="#" class="btn btn-outline-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+<section class="restaurant-section" id="restaurant">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-subtitle">Culinary Excellence</div>
+            <h2 class="section-title">Fine Dining Experience</h2>
+            <p class="section-description">Savor exquisite cuisine crafted by our master chefs using the finest local and international ingredients</p>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6 mb-4">
+                <img src="images/restaurant/restaurant.jpg" alt="Restaurant" style="width: 100%; border-radius: 20px; box-shadow: 0 15px 50px rgba(0,0,0,0.1);">
+            </div>
+            <div class="col-lg-6">
+                <div class="menu-preview">
+                    <h3 style="font-size: 2rem; color: var(--deep-navy); margin-bottom: 2rem;">Signature Dishes</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Highlands Trout Fillet</div>
+                            <small style="color: var(--charcoal);">Fresh from local waters</small>
+                        </div>
+                        <div class="menu-item-price">M 201.50</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Lamb Chops</div>
+                            <small style="color: var(--charcoal);">Tender & perfectly seasoned</small>
+                        </div>
+                        <div class="menu-item-price">M 178.50</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Rump Steak</div>
+                            <small style="color: var(--charcoal);">Premium cut, cooked to perfection</small>
+                        </div>
+                        <div class="menu-item-price">M 178.50</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Gourmet Breakfast</div>
+                            <small style="color: var(--charcoal);">Farm-fresh ingredients</small>
+                        </div>
+                        <div class="menu-item-price">M 115.00</div>
+                    </div>
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 2px solid var(--warm-taupe);">
+                        <p style="font-size: 0.9rem; color: var(--charcoal); margin-bottom: 1rem;">
+                            <strong>Opening Hours:</strong><br>
+                            Breakfast: 6:30 AM - 10:30 AM<br>
+                            Lunch: 12:00 PM - 3:00 PM<br>
+                            Dinner: 6:00 PM - 9:30 PM
+                        </p>
+                        <p style="font-size: 0.9rem; color: var(--charcoal);">
+                            <strong>Reservations:</strong> +266 5869 3975
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- View Full Menu Button -->
+        <div class="text-center mb-4">
+            <button class="btn-view-full-menu" id="toggleFullMenuBtn">
+                <i class="fas fa-book-open"></i> View Full Menu
+                <i class="fas fa-chevron-down menu-arrow"></i>
+            </button>
+        </div>
+
+        <!-- Collapsible Full Menu Section -->
+        <div class="full-menu-container" id="fullMenuContainer" style="display: none;">
+            <section class="menu-section">
+                <div class="container">
+                    <h2 class="text-center mb-5" style="color: var(--text-color);">Our Complete Menu</h2>
+
+                    <div class="menu-tabs">
+                        <button class="menu-tab active" data-menu="breakfast">
+                            <i class="fas fa-coffee"></i> Breakfast
+                        </button>
+                        <button class="menu-tab" data-menu="lunch-dinner">
+                            <i class="fas fa-utensils"></i> Lunch/Dinner
+                        </button>
+                        <button class="menu-tab" data-menu="dessert">
+                            <i class="fas fa-ice-cream"></i> Dessert
+                        </button>
+                        <button class="menu-tab" data-menu="beverages">
+                            <i class="fas fa-glass-whiskey"></i> Beverages
+                        </button>
+                    </div>
+
+                    <div class="menu-items">
+                        <!-- BREAKFAST MENU -->
+                        <div class="row g-4 menu-category" id="breakfast-menu">
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/hot-breakfast.jpg" alt="Hot Breakfast" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EHot Breakfast %3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 115.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Hot Breakfast</h4>
+                                        <p>
+                                            Home-made bread, vegetables and 2 eggs, served with one of the following:<br>
+                                            • Bacon and Vienna sausage<br>
+                                            • Onion rings and wors<br>
+                                            • Onion ring and cocktail beef sausage
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/breakfast-cereals.jpg" alt="Breakfast Cereals" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EBreakfast Cereals %3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 25.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Breakfast Cereals</h4>
+                                        <p>
+                                            Served with milk/yoghurt<br>
+                                            • All bran flakes<br>
+                                            • Corn flakes<br>
+                                            • Weet-Bix
+                                        </p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-leaf"></i> vegetarian
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/soft-porridge.jpg" alt="Soft Porridge" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ESoft Porridge%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 15.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Home-made Soft Porridge</h4>
+                                        <p>
+                                            Served with milk/yoghurt<br>
+                                            • Maize meal<br>
+                                            • Sorghum
+                                        </p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-leaf"></i> vegetarian
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/sandwiches.jpg" alt="Sandwiches" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ESandwiches%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 52.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Sandwiches</h4>
+                                        <p>
+                                            Toast or plain bread with:<br>
+                                            • Cheese and tomato<br>
+                                            • Bacon and egg<br>
+                                            • Chicken mayo
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LUNCH/DINNER MENU -->
+                        <div class="row g-4 menu-category" id="lunch-dinner-menu" style="display: none;">
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/lamb-chops.jpg" alt="Lamb Chops" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ELamb Chops%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 178.50</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Lamb Chops</h4>
+                                        <p>Served with your choice of fries, potato wedges, mashed potato, pasta, rice, papa, or seasonal vegetables</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/pork-chops.jpg" alt="Pork Chops" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EPork Chops%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 161.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Pork Chops</h4>
+                                        <p>Served with your choice of fries, potato wedges, mashed potato, pasta, rice, papa, or seasonal vegetables</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/rump-steak.jpg" alt="Rump Steak" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ERump Steak%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 178.50</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Rump Steak</h4>
+                                        <p>Served with your choice of fries, potato wedges, mashed potato, pasta, rice, papa, or seasonal vegetables</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/highlands-trout-fillet.jpg" alt="Highlands Trout Fillet" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ETrout Fillet%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 201.50</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Highlands Trout Fillet</h4>
+                                        <p>Fresh from local waters. Served with your choice of sides</p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-heart"></i> healthy
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/highlands-trout-full.jpg" alt="Highlands Trout Full" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EFull Trout%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 270.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Highlands Trout Full</h4>
+                                        <p>Whole fresh trout. Served with your choice of sides</p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-heart"></i> healthy
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/chicken-fillet.jpg" alt="Chicken Fillet" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EChicken Fillet%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 149.50</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Chicken Fillet</h4>
+                                        <p>Tender chicken breast. Served with your choice of sides</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- DESSERT MENU -->
+                        <div class="row g-4 menu-category" id="dessert-menu" style="display: none;">
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/malva-pudding.jpg" alt="Malva Pudding" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EMalva Pudding%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 55.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Malva Pudding</h4>
+                                        <p>Served with hot custard</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/fruit-cocktail.jpg" alt="Fruit Cocktail" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EFruit Cocktail%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 38.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Fruit Cocktail</h4>
+                                        <p>Served with dessert cream</p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-leaf"></i> vegetarian
+                                            </span>
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-heart"></i> healthy
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/muffins.jpg" alt="Muffins" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EMuffins%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 45.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Muffins</h4>
+                                        <p>Served with caramel sauce</p>
+                                        <div class="dietary-info">
+                                            <span class="dietary-tag">
+                                                <i class="fas fa-leaf"></i> vegetarian
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BEVERAGES MENU -->
+                        <div class="row g-4 menu-category" id="beverages-menu" style="display: none;">
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/juice.jpg" alt="Juice" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3EJuice%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 25.50</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Fresh Juice</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/coffee.jpg" alt="Coffee" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ECoffee%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 17.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Coffee</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="images/menu/cappuccino.jpg" alt="Cappuccino" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'%3E%3Crect width=\'600\' height=\'400\' fill=\'%23EAE2D7\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'Arial, sans-serif\' font-size=\'30\' fill=\'%23333333\'%3ECappuccino%3C/text%3E%3C/svg%3E'" />
+                                        <div class="price">M 33.00</div>
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <h4>Cappuccino</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <!-- Wine & Liquor Section -->
+    <section class="wine-section" id="wine">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Wine & Liquor</div>
+                <h2 class="section-title">Wine & Liquor Menu</h2>
+                <p class="section-description">A curated selection of wines, spirits, cocktails and more — thoughtfully chosen for every palate.</p>
+            </div>
+            <!-- Compact summary shown by default; full menu is collapsible -->
+            <div class="wine-summary">
+                <div class="wine-highlights">
+                    <div class="wine-highlights-title">Popular Wines</div>
+                    <ul class="highlight-list">
+                        <li class="highlight-item">
+                            <img src="images/wine/house-red.svg" alt="House Red">
+                            <div class="highlight-meta">
+                                <span class="highlight-name">House Red (by glass)</span>
+                                <span class="highlight-price">M 40.00</span>
+                            </div>
+                        </li>
+                        <li class="highlight-item">
+                            <img src="images/wine/house-white.svg" alt="House White">
+                            <div class="highlight-meta">
+                                <span class="highlight-name">House White (by glass)</span>
+                                <span class="highlight-price">M 28.00</span>
+                            </div>
+                        </li>
+                        <li class="highlight-item">
+                            <img src="images/wine/fat-bastard-merlot.svg" alt="Fat Bastard Merlot">
+                            <div class="highlight-meta">
+                                <span class="highlight-name">Fat Bastard — Merlot</span>
+                                <span class="highlight-price">M 318.50</span>
+                            </div>
+                        </li>
+                        <li class="highlight-item">
+                            <img src="images/wine/fat-bastard-chardonnay.svg" alt="Fat Bastard Chardonnay">
+                            <div class="highlight-meta">
+                                <span class="highlight-name">Fat Bastard — Chardonnay</span>
+                                <span class="highlight-price">M 245.00</span>
+                            </div>
+                        </li>
+                        <li class="highlight-item">
+                            <img src="images/wine/signature-cocktails.svg" alt="Signature Cocktails">
+                            <div class="highlight-meta">
+                                <span class="highlight-name">Signature Cocktails</span>
+                                <span class="highlight-price">Available</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="text-center" style="margin-top:0.75rem;">
+                    <button id="toggleWineBtn" class="btn btn-view-full-menu">View Full Wine & Liquor Menu</button>
+                </div>
+            </div>
+
+            <div class="wine-full-container" id="wineFullContainer" style="display: none;">
+            <div class="wine-menu-grid">
+                <div class="menu-column">
+                    <h4 class="menu-column-title">House & Sparkling Wines</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">House Wines by Glass — Red</span><span class="menu-item-price">M 40.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">House Wines by Glass — White</span><span class="menu-item-price">M 28.00</span></li>
+                        <li class="menu-item-divider">Wines by the Bottle</li>
+                        <li class="menu-item-row"><span class="menu-item-name">J.C. Le Roux Le Domaine (Sparkling)</span><span class="menu-item-price">M 208.50</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">J.C. Le Roux La Fleurette (Sparkling)</span><span class="menu-item-price">M 220.50</span></li>
+                    </ul>
+
+                    <h4 class="menu-column-title">Red Wines</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Fat Bastard Merlot</span><span class="menu-item-price">M 318.50</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Fat Bastard Golden Reserve</span><span class="menu-item-price">M 311.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Alto Rouge</span><span class="menu-item-price">M 245.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Rupert & Rothschild</span><span class="menu-item-price">M 608.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">The Chocolate Block</span><span class="menu-item-price">M 737.50</span></li>
+                    </ul>
+                </div>
+
+                <div class="menu-column">
+                    <h4 class="menu-column-title">White Wines</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Fat Bastard Chardonnay</span><span class="menu-item-price">M 245.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Protea Chardonnay</span><span class="menu-item-price">M 203.50</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Leopard’s Leap Chardonnay</span><span class="menu-item-price">M 179.00</span></li>
+                    </ul>
+
+                    <h4 class="menu-column-title">Spirits & Liquor</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Whiskey — Jack Daniels</span><span class="menu-item-price">M 43.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Whiskey — Jim Beam</span><span class="menu-item-price">M 28.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Whiskey — Johnnie Walker</span><span class="menu-item-price">M 55.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Rum — Captain Morgan Spiced Gold</span><span class="menu-item-price">M 24.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Tequila — Olmeca Gold</span><span class="menu-item-price">M 37.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Liqueur — Amarula</span><span class="menu-item-price">M 22.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Liqueur — Kahlua</span><span class="menu-item-price">M 37.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Liqueur — Jägermeister</span><span class="menu-item-price">M 42.00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="wine-extra-grid">
+                <div class="menu-column">
+                    <h4 class="menu-column-title">Gin & Vodka</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Tanqueray Original</span><span class="menu-item-price">M 59.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Tanqueray Sevilla</span><span class="menu-item-price">M 40.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">1818 Smirnoff Vodka</span><span class="menu-item-price">M 22.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Brave Hart Vodka</span><span class="menu-item-price">M 16.00</span></li>
+                    </ul>
+                </div>
+
+                <div class="menu-column">
+                    <h4 class="menu-column-title">Cocktails & Mocktails</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Mocktail — Flirter (Non–Alcoholic)</span><span class="menu-item-price">M 40.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Mocktail — Sweet Sunrise</span><span class="menu-item-price">M 39.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Cocktail — Deep Red Sea</span><span class="menu-item-price">M 116.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Cocktail — Long Island Tea</span><span class="menu-item-price">M 128.00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="wine-bottom-row">
+                <div class="menu-column">
+                    <h4 class="menu-column-title">Beers & Ciders</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Black Label 330ml</span><span class="menu-item-price">M 39.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Maluti Lager 500ml</span><span class="menu-item-price">M 49.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Castle Lite 500ml</span><span class="menu-item-price">M 47.50</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Savanna Dry 330ml (Cider)</span><span class="menu-item-price">M 55.00</span></li>
+                    </ul>
+                </div>
+                <div class="menu-column">
+                    <h4 class="menu-column-title">Cordials & Mixers</h4>
+                    <ul class="menu-list">
+                        <li class="menu-item-row"><span class="menu-item-name">Kola Tonic</span><span class="menu-item-price">M 7.00</span></li>
+                        <li class="menu-item-row"><span class="menu-item-name">Passion Fruit</span><span class="menu-item-price">M 7.00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            </div>
+
+            </div><!-- /.wine-full-container -->
+
+        </div>
+    </section>
+    <!-- About section moved below Wine & Liquor -->
+
+    <!-- About Us (Concise & Balanced) -->
+    <section class="about-section about-compact" id="about" aria-labelledby="about-heading">
+        <div class="container">
+            <div class="about-compact-inner d-flex align-items-center gap-4">
+                <div class="about-compact-content">
+                    <h2 id="about-heading" class="section-title">About Highlands Lodge</h2>
+                    <p class="about-lead">A warm, refined retreat perched above Mabunyaneng River. We combine locally inspired design, attentive hospitality, and sustainably-minded service to create memorable stays for every guest.</p>
+
+                    <div class="about-features d-flex gap-3 mt-3">
+                        <div class="feature-item text-center">
+                            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                            <div class="feature-label">Quality</div>
+                        </div>
+                        <div class="feature-item text-center">
+                            <div class="feature-icon"><i class="fas fa-users"></i></div>
+                            <div class="feature-label">Community</div>
+                        </div>
+                        <div class="feature-item text-center">
+                            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                            <div class="feature-label">Sustainability</div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta mt-3">
+                        <a href="#rooms" class="btn-view-room">Explore Rooms</a>
+                        <a href="#find-us" class="btn btn-outline-secondary ms-2">Find Us</a>
+                    </div>
+                
+                    <!-- Compact VMV / Principles / Stakeholders (cards with expandable details) -->
+                    <div class="about-mini-vmv mt-4">
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="vmv-card-compact">
+                                    <div class="vmv-compact-icon"><i class="fas fa-eye"></i></div>
+                                    <h4 class="vmv-compact-title">Vision</h4>
+                                    <p class="vmv-compact-lead">To be the premier lodging destination in Lesotho — trusted for comfort and quality.</p>
+                                    <div class="vmv-expandable">
+                                        <p>To be number one lodging facility in Lesotho.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="vmv-card-compact">
+                                    <div class="vmv-compact-icon"><i class="fas fa-bullseye"></i></div>
+                                    <h4 class="vmv-compact-title">Mission</h4>
+                                    <p class="vmv-compact-lead">Deliver exceptional guest experiences through people and thoughtful service.</p>
+                                    <div class="vmv-expandable">
+                                        <p>We will constantly strive to deliver exceptional guests experience through dedicated and passionate people and by offering luxurious rooms at a competitive and affordable price.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="vmv-card-compact">
+                                    <div class="vmv-compact-icon"><i class="fas fa-heart"></i></div>
+                                    <h4 class="vmv-compact-title">Values</h4>
+                                    <p class="vmv-compact-lead">Respect, Integrity, Innovation, Care & Accountability.</p>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mt-3">
+                            <div class="col-md-6">
+                                <div class="vmv-card-compact">
+                                    <div class="vmv-compact-icon"><i class="fas fa-handshake"></i></div>
+                                    <h4 class="vmv-compact-title">Principles</h4>
+                                    <p class="vmv-compact-lead">Leadership, strong relationships, and community focus.</p>
+                                    <div class="vmv-expandable">
+                                        <p>Highlands Lodge believes in effective leadership and excellent relationships with guests, staff and community.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="vmv-card-compact">
+                                    <div class="vmv-compact-icon"><i class="fas fa-users"></i></div>
+                                    <h4 class="vmv-compact-title">People & Community</h4>
+                                    <p class="vmv-compact-lead">We prioritize our employees, guests, and community in everything we do.</p>
+                                    <div class="vmv-expandable">
+                                        <p><strong>Employees:</strong> We recognise that employees are the lifeblood of our business and are therefore committed to creating a respectful and positive workplace environment that promotes involvement, collaboration and innovation.</p>
+                                        <p><strong>Customers:</strong> Our customers are the reason why we exist. We put systems in place to understand and exceed their expectations and harness technology to serve them better.</p>
+                                        <p><strong>Community:</strong> The community is integral to Highlands Lodge; we build relationships and include community service in our planning.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Find Us (Google Map) -->
+    <section id="find-us" class="find-us-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Get In Touch</div>
+                <h2 class="section-title">Find Us</h2>
+                <p class="section-description">We're located in Mapholaneng Ha Moupu, Mokhotlong. Use the map below to get directions to Highlands Lodge.</p>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-4">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps?q=Mapholaneng+Ha+Moupu+Mokhotlong+Lesotho&amp;output=embed"
+                            width="100%"
+                            height="450"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <h4>Highlands Lodge</h4>
+                    <p>
+                        Mapholaneng Ha Moupu, Mokhotlong<br>
+                        Lesotho<br>
+                    </p>
+                    <p>
+                        <strong>Phone:</strong> +266 5869 3975<br>
+                        <strong>alt     :</strong> +266 6269 3975<br>
+                        <strong>alt     :</strong> +266 5201 0912<br>
+                        <strong>Email:</strong> admin@highlandslodge.co.ls
+                    </p>
+                    <p>Open daily. For directions, click 'View larger map' in the map frame to open Google Maps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="elegant-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-brand">HIGHLANDS LODGE</h3>
+                    <p style="color: var(--soft-cream); line-height: 1.8;">Experience luxury and comfort at its finest. Our hotel combines elegant design with world-class service to create unforgettable stays for our guests.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="#" style="color: var(--primary-gold); font-size: 1.5rem; margin-right: 1rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: var(--primary-gold); font-size: 1.5rem; margin-right: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: var(--primary-gold); font-size: 1.5rem; margin-right: 1rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: var(--primary-gold); font-size: 1.5rem;"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 mb-4">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 1.5rem;">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#about">About Us</a>
+                        <a href="#rooms">Rooms</a>
+                        <a href="#restaurant">Restaurant</a>
+                        <a href="#services">Services</a>
+                        <a href="#venues">Venues</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 1.5rem;">Services</h4>
+                    <div class="footer-links">
+                        <a href="#book">Room Booking</a>
+                        <a href="#restaurant">Fine Dining</a>
+                        <a href="#venues">Event Spaces</a>
+                        <a href="#">Catering</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 1.5rem;">Contact Us</h4>
+                    <p style="color: var(--soft-cream); line-height: 1.8;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--primary-gold); margin-right: 0.5rem;"></i>
+                        Mapholaneng Ha Moupu, Mokhotlong<br><br>
+                        <i class="fas fa-phone" style="color: var(--primary-gold); margin-right: 0.5rem;"></i>
+                        +266 5869 3975<br><br>
+                        <i class="fas fa-envelope" style="color: var(--primary-gold); margin-right: 0.5rem;"></i>
+                        admin@highlandslodge.co.ls
+                    </p>
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 3rem; padding-top: 2rem; text-align: center;">
+                <p style="color: var(--soft-cream); margin: 0;">© 2025 Highlands Lodge. All Rights Reserved. Designed with <i class="fas fa-heart" style="color: var(--primary-gold);"></i> by Vodacom business</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/+26658693975?text=Hello! I'd like to inquire about..." class="whatsapp-fab" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
